@@ -1,0 +1,30 @@
+# Full AI stack — install these to turn the grey "fallback" badges green.
+# Each is optional and detected at runtime; the app works without any of them.
+
+# Base UI
+streamlit>=1.31
+plotly>=5.18
+
+# Agent framework (optional graph wrapper)
+langchain>=0.2
+langgraph>=0.2
+
+# Retrieval-Augmented Generation (semantic search)
+chromadb>=0.5
+sentence-transformers>=3.0
+
+# Vernacular voice + translation
+gtts>=2.5            # text-to-speech (no API key)
+faster-whisper>=1.0  # speech-to-text (CPU friendly)
+deep-translator>=1.11  # free translation, no API key
+
+# Synthetic demo data
+faker>=25.0
+
+# Tests
+pytest>=8.0
+
+# NOTE: the local LLM (Llama 3.2) runs via the Ollama desktop app, not pip.
+#   1) Install Ollama from https://ollama.com
+#   2) Run:  ollama pull llama3.2
+# DigiSaarthi talks to it over http://localhost:11434 automatically.

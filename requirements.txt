@@ -1,0 +1,4 @@
+# Minimal install — the demo runs fully with just these.
+# Everything else (LLM, semantic search, voice) is OPTIONAL and auto-detected.
+streamlit>=1.31
+plotly>=5.18
